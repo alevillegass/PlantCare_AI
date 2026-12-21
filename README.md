@@ -44,6 +44,15 @@ The application loads a pretrained model without retraining it.
 
 The model was trained on the PlantVillage dataset. Its performance may decrease when using images captured under different lighting, backgrounds or real-world conditions.
 
+## Application Demo Video
+
+The following video demonstrates the PlantCare AI application,
+including image upload, disease classification, confidence
+scores and two prediction examples.
+
+[Watch the demonstration video] https://drive.google.com/file/d/1hKsCT86ICOCa9cYD-n83rBlBzFDDb6Ho/view?usp=sharing
+
+
 ## Authors
 
 - Alejandra Villegas
